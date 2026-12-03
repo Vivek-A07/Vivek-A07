@@ -46,7 +46,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=38BDF8&vCenter=true&width=400&height=35&lines=03.+%2F%2F+Featured+Projects" alt="Featured Projects" />
 
 > ### **1. STM32 Microcontroller Firmware Suite**
-> **Repository:** [`Vivek-A07/Microcontroller-Projects`](https://github.com/Vivek-A07/Microcontroller-Projects) &nbsp;|&nbsp; **Stack:** `STM32F103 (Blue Pill)` • `Embedded C` • `HAL / CMSIS` • `PicSimLab`
+> **Repository:** [`Vivek-A07/Microcontroller-Projects`](https://github.com/Vivek-A07/Microcontroller-Projects) &nbsp;|&nbsp; **Stack:** `STM32F103 (Blue Pill)` • `Embedded C` • `HAL` • `PicSimLab`
 >
 > <details>
 > <summary title="1. Temperature-Monitoring-System&#10;2. PWM-LED-Brightness-Control&#10;3. Multi-Mode-LED-Controller&#10;4. Binary-Counter-Display"><b>View Firmware Projects</b></summary>
