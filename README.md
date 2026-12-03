@@ -43,6 +43,30 @@
 
 <br/>
 
+
+
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=FF6B00&vCenter=true&width=440&height=35&lines=03.+%2F%2F+Internship+Experience" alt="Internship Experience" />
+
+> ### **Embedded Systems Intern — Emertxe Information Technologies**
+> **Duration:** June 2026 – July 2026 &nbsp;|&nbsp; **Domain:** Embedded Systems
+>
+> Worked on a Real-Time Electric Vehicle Dashboard & ADAS Warning System using STM32 and Embedded C.
+>
+> - Developed STM32 firmware in C to interface HC-SR04 ultrasonic sensors and detect nearby obstacles.
+> - Used UART communication to send vehicle speed, battery SOC, and motor data to a Python dashboard.
+> - Implemented distance-threshold logic and Time-to-Collision (TTC) calculations for Forward Collision Warning (FCW) and Blind-Spot Detection.
+> - Tested the system using STM32CubeIDE, PICSimLab, and virtual COM port connectivity.
+>
+> **Repository:** [`Vivek-A07/Internship`](https://github.com/Vivek-A07/Internship) &nbsp;|&nbsp; **Stack:** `STM32F103C8T6` • `Embedded C` • `STM32 HAL` • `UART` • `HC-SR04` • `Python` • `PICSimLab`
+
+<br/>
+
+
+
+
+
+
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=38BDF8&vCenter=true&width=400&height=35&lines=03.+%2F%2F+Featured+Projects" alt="Featured Projects" />
 
 > ### **1. STM32 Microcontroller Firmware Suite**
