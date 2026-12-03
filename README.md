@@ -57,6 +57,7 @@
 > - Implemented distance-threshold logic and Time-to-Collision (TTC) calculations for Forward Collision Warning (FCW) and Blind-Spot Detection.
 > - Tested the system using STM32CubeIDE, PICSimLab, and virtual COM port connectivity.
 >
+> > **Certificate:** [View Internship Completion Certificate](https://drive.google.com/file/d/1E5pz4UJtTJH-W-DthVUw42HCzDLev9zL/view?usp=sharing)
 > **Repository:** [`Vivek-A07/Internship`](https://github.com/Vivek-A07/Internship) &nbsp;|&nbsp; **Stack:** `STM32F103C8T6` • `Embedded C` • `STM32 HAL` • `UART` • `HC-SR04` • `Python` • `PICSimLab`
 
 <br/>
