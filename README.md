@@ -45,7 +45,7 @@
 
 
 
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=FF6B00&vCenter=true&width=440&height=35&lines=03.+%2F%2F+Internship+Experience" alt="Internship Experience" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=38BDF8&vCenter=true&width=440&height=35&lines=03.+%2F%2F+Internship+Experience" alt="Internship Experience" />
 
 > ### **Embedded Systems Intern — Emertxe Information Technologies**
 > **Duration:** June 2026 – July 2026 &nbsp;|&nbsp; **Domain:** Embedded Systems
@@ -67,7 +67,7 @@
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=38BDF8&vCenter=true&width=400&height=35&lines=03.+%2F%2F+Featured+Projects" alt="Featured Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2200&pause=999999&color=FF6B00&vCenter=true&width=400&height=35&lines=04.+%2F%2F+Featured+Projects" alt="Featured Projects" />
 
 > ### **1. STM32 Microcontroller Firmware Suite**
 > **Repository:** [`Vivek-A07/Microcontroller-Projects`](https://github.com/Vivek-A07/Microcontroller-Projects) &nbsp;|&nbsp; **Stack:** `STM32F103 (Blue Pill)` • `Embedded C` • `HAL` • `PicSimLab`
@@ -105,7 +105,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=999999&color=FF6B00&vCenter=true&width=480&height=35&lines=04.+%2F%2F+Certifications+%26+Awards" alt="Certifications & Awards" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=999999&color=38BDF8&vCenter=true&width=480&height=35&lines=05.+%2F%2F+Certifications+%26+Awards" alt="Certifications & Awards" />
 
 
 > - **Emertxe Certified Embedded Professional — Emertxe Information Technologies** (`Student Spot Award (2x)`) &nbsp;|&nbsp; [**`View Certificate ↗`**](https://drive.google.com/drive/folders/1iTc4nyr9kFJOLVmo8b4UXKoQ566uVbRJ?usp=sharing)
@@ -116,7 +116,7 @@
 <br/>
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=999999&color=38BDF8&vCenter=true&width=440&height=35&lines=05.+%2F%2F+Connect+%26+Profiles" alt="Connect & Profiles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=999999&color=FF6B00&vCenter=true&width=440&height=35&lines=06.+%2F%2F+Connect+%26+Profiles" alt="Connect & Profiles" />
 
 > **Open to Embedded Systems & Firmware Engineering Roles**  
 > [**`LinkedIn ↗`**](https://www.linkedin.com/in/vivek-acharya/) &nbsp;•&nbsp;[**`Email ↗`**](https://mail.google.com/mail/?view=cm&fs=1&to=vivekacharya299@gmail.com) &nbsp;•&nbsp; [**`Download Resume ↗`**](https://drive.google.com/file/d/1ecMUQ-Klnn9_ExCuWkfg28hPpmSttClU/view?usp=drive_link) &nbsp;•&nbsp; [**`GitHub Repositories ↗`**](https://github.com/Vivek-A07?tab=repositories)
